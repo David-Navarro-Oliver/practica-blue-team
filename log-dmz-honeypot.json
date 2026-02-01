@@ -1,0 +1,199 @@
+{
+  "_index": ".ds-logs-filestream.generic-cowrie-2026.01.28-000001",
+  "_id": "AZwaTPtqr688YcG8cH7k",
+  "_version": 1,
+  "_source": {
+    "@timestamp": "2026-02-01T17:41:45.947Z",
+    "agent": {
+      "ephemeral_id": "dc42a041-be7f-44ad-95f5-a7f4aed662ac",
+      "id": "ea4246c1-ec1f-4da9-b559-480336c39ad3",
+      "name": "DavidUbuntu",
+      "type": "filebeat",
+      "version": "9.2.4"
+    },
+    "data_stream": {
+      "dataset": "filestream.generic",
+      "namespace": "cowrie",
+      "type": "logs"
+    },
+    "ecs": {
+      "version": "8.0.0"
+    },
+    "elastic_agent": {
+      "id": "ea4246c1-ec1f-4da9-b559-480336c39ad3",
+      "snapshot": false,
+      "version": "9.2.4"
+    },
+    "event": {
+      "agent_id_status": "verified",
+      "dataset": "filestream.generic",
+      "ingested": "2026-02-01T17:42:42Z"
+    },
+    "host": {
+      "architecture": "x86_64",
+      "containerized": false,
+      "hostname": "DavidUbuntu",
+      "id": "6e1f327af7a24a81a39f3eb519cd5c3c",
+      "ip": [
+        "192.168.200.99",
+        "fe80::b0c9:b802:756b:f475",
+        "172.17.0.1",
+        "fe80::e4ec:29ff:febc:a17f",
+        "fe80::6cef:10ff:feaf:da4c"
+      ],
+      "mac": [
+        "08-00-27-C1-C3-7D",
+        "6E-EF-10-AF-DA-4C",
+        "E6-EC-29-BC-A1-7F"
+      ],
+      "name": "davidubuntu",
+      "os": {
+        "codename": "jammy",
+        "family": "debian",
+        "kernel": "6.8.0-90-generic",
+        "name": "Ubuntu",
+        "platform": "ubuntu",
+        "type": "linux",
+        "version": "22.04.5 LTS (Jammy Jellyfish)"
+      }
+    },
+    "input": {
+      "type": "filestream"
+    },
+    "log": {
+      "file": {
+        "device_id": "2051",
+        "fingerprint": "c8bdc95817ae2f2323f67b4266dfa9837dc62e56ef0a6cb17c1ba563221fa33b",
+        "inode": "1181503",
+        "path": "/home/david/logs-cowrie.log"
+      },
+      "offset": "15733"
+    },
+    "message": "2026-02-01T17:41:44+0000 [HoneyPotSSHTransport,4,192.168.1.38] Command found: uname -a"
+  },
+  "fields": {
+    "elastic_agent.version": [
+      "9.2.4"
+    ],
+    "host.os.name.text": [
+      "Ubuntu"
+    ],
+    "host.hostname": [
+      "DavidUbuntu"
+    ],
+    "host.mac": [
+      "08-00-27-C1-C3-7D",
+      "6E-EF-10-AF-DA-4C",
+      "E6-EC-29-BC-A1-7F"
+    ],
+    "host.ip": [
+      "192.168.200.99",
+      "fe80::b0c9:b802:756b:f475",
+      "172.17.0.1",
+      "fe80::e4ec:29ff:febc:a17f",
+      "fe80::6cef:10ff:feaf:da4c"
+    ],
+    "agent.type": [
+      "filebeat"
+    ],
+    "event.module": [
+      "filestream"
+    ],
+    "host.os.version": [
+      "22.04.5 LTS (Jammy Jellyfish)"
+    ],
+    "host.os.kernel": [
+      "6.8.0-90-generic"
+    ],
+    "log.file.device_id": [
+      "2051"
+    ],
+    "host.os.name": [
+      "Ubuntu"
+    ],
+    "agent.name": [
+      "DavidUbuntu"
+    ],
+    "elastic_agent.snapshot": [
+      false
+    ],
+    "host.name": [
+      "davidubuntu"
+    ],
+    "event.agent_id_status": [
+      "verified"
+    ],
+    "host.id": [
+      "6e1f327af7a24a81a39f3eb519cd5c3c"
+    ],
+    "host.os.type": [
+      "linux"
+    ],
+    "elastic_agent.id": [
+      "ea4246c1-ec1f-4da9-b559-480336c39ad3"
+    ],
+    "data_stream.namespace": [
+      "cowrie"
+    ],
+    "host.os.codename": [
+      "jammy"
+    ],
+    "input.type": [
+      "filestream"
+    ],
+    "log.offset": [
+      "15733"
+    ],
+    "message": [
+      "2026-02-01T17:41:44+0000 [HoneyPotSSHTransport,4,192.168.1.38] Command found: uname -a"
+    ],
+    "data_stream.type": [
+      "logs"
+    ],
+    "host.architecture": [
+      "x86_64"
+    ],
+    "event.ingested": [
+      "2026-02-01T17:42:42.000Z"
+    ],
+    "@timestamp": [
+      "2026-02-01T17:41:45.947Z"
+    ],
+    "agent.id": [
+      "ea4246c1-ec1f-4da9-b559-480336c39ad3"
+    ],
+    "ecs.version": [
+      "8.0.0"
+    ],
+    "host.containerized": [
+      false
+    ],
+    "host.os.platform": [
+      "ubuntu"
+    ],
+    "log.file.inode": [
+      "1181503"
+    ],
+    "data_stream.dataset": [
+      "filestream.generic"
+    ],
+    "log.file.path": [
+      "/home/david/logs-cowrie.log"
+    ],
+    "agent.ephemeral_id": [
+      "dc42a041-be7f-44ad-95f5-a7f4aed662ac"
+    ],
+    "agent.version": [
+      "9.2.4"
+    ],
+    "log.file.fingerprint": [
+      "c8bdc95817ae2f2323f67b4266dfa9837dc62e56ef0a6cb17c1ba563221fa33b"
+    ],
+    "host.os.family": [
+      "debian"
+    ],
+    "event.dataset": [
+      "filestream.generic"
+    ]
+  }
+}

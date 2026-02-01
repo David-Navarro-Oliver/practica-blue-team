@@ -1,0 +1,388 @@
+{
+  "_index": ".ds-logs-suricata.eve-default-2026.01.27-000001",
+  "_id": "AZwSJftqr688YcFfMtie",
+  "_version": 1,
+  "_source": {
+    "@timestamp": "2026-01-31T03:42:43.632Z",
+    "agent": {
+      "ephemeral_id": "46844854-fe52-4b25-8e97-1d998257571d",
+      "id": "ea4246c1-ec1f-4da9-b559-480336c39ad3",
+      "name": "DavidUbuntu",
+      "type": "filebeat",
+      "version": "9.2.4"
+    },
+    "data_stream": {
+      "dataset": "suricata.eve",
+      "namespace": "default",
+      "type": "logs"
+    },
+    "destination": {
+      "address": "192.168.250.1",
+      "ip": "192.168.250.1",
+      "port": 53
+    },
+    "dns": {
+      "answers": [
+        {
+          "data": "web.prod.dradis.netflix.com",
+          "name": "web.prod.cloud.netflix.com",
+          "type": "CNAME",
+          "ttl": 28
+        },
+        {
+          "data": "web.prod.us-east-1.internal.dradis.netflix.com",
+          "name": "web.prod.dradis.netflix.com",
+          "type": "CNAME",
+          "ttl": 10
+        },
+        {
+          "data": "apiproxy-website-nlb-prod-2-22bf9dee8ebc92ff.elb.us-east-1.amazonaws.com",
+          "name": "web.prod.us-east-1.internal.dradis.netflix.com",
+          "type": "CNAME",
+          "ttl": 10
+        },
+        {
+          "data": "2600:1f18:631e:2f82:c8cd:27b2:00ac:8dbf",
+          "name": "apiproxy-website-nlb-prod-2-22bf9dee8ebc92ff.elb.us-east-1.amazonaws.com",
+          "type": "AAAA",
+          "ttl": 50
+        },
+        {
+          "data": "2600:1f18:631e:2f80:77e5:13a7:6533:7584",
+          "name": "apiproxy-website-nlb-prod-2-22bf9dee8ebc92ff.elb.us-east-1.amazonaws.com",
+          "type": "AAAA",
+          "ttl": 50
+        },
+        {
+          "data": "2600:1f18:631e:2f84:ceae:e049:001e:6a96",
+          "name": "apiproxy-website-nlb-prod-2-22bf9dee8ebc92ff.elb.us-east-1.amazonaws.com",
+          "type": "AAAA",
+          "ttl": 50
+        }
+      ],
+      "header_flags": [
+        "RD",
+        "RA"
+      ],
+      "id": "61968",
+      "question": {
+        "name": "web.prod.cloud.netflix.com",
+        "registered_domain": "netflix.com",
+        "subdomain": "web.prod.cloud",
+        "top_level_domain": "com",
+        "type": "AAAA"
+      },
+      "resolved_ip": [
+        "2600:1f18:631e:2f82:c8cd:27b2:ac:8dbf",
+        "2600:1f18:631e:2f80:77e5:13a7:6533:7584",
+        "2600:1f18:631e:2f84:ceae:e049:1e:6a96"
+      ],
+      "response_code": "NOERROR",
+      "type": "answer"
+    },
+    "ecs": {
+      "version": "8.17.0"
+    },
+    "elastic_agent": {
+      "id": "ea4246c1-ec1f-4da9-b559-480336c39ad3",
+      "snapshot": false,
+      "version": "9.2.4"
+    },
+    "event": {
+      "agent_id_status": "verified",
+      "category": [
+        "network"
+      ],
+      "created": "2026-01-31T03:42:44.416Z",
+      "dataset": "suricata.eve",
+      "ingested": "2026-01-31T03:42:45Z",
+      "kind": "event",
+      "type": [
+        "protocol"
+      ]
+    },
+    "input": {
+      "type": "log"
+    },
+    "log": {
+      "file": {
+        "path": "/var/log/suricata/eve.json"
+      },
+      "offset": 18362078
+    },
+    "network": {
+      "community_id": "1:mso6ydrCyh1tnB2H95VSPkgPpIM=",
+      "protocol": "dns",
+      "transport": "udp"
+    },
+    "observer": {
+      "hostname": "DavidUbuntu",
+      "ip": [
+        "192.168.250.100",
+        "fe80::b0c9:b802:756b:f475",
+        "172.17.0.1"
+      ],
+      "mac": [
+        "08-00-27-C1-C3-7D",
+        "C6-DB-E1-BF-39-A6"
+      ],
+      "product": "Suricata",
+      "type": "ids",
+      "vendor": "OISF"
+    },
+    "related": {
+      "ip": [
+        "2600:1f18:631e:2f82:c8cd:27b2:ac:8dbf",
+        "2600:1f18:631e:2f80:77e5:13a7:6533:7584",
+        "2600:1f18:631e:2f84:ceae:e049:1e:6a96",
+        "192.168.250.100",
+        "192.168.250.1"
+      ]
+    },
+    "source": {
+      "address": "192.168.250.100",
+      "ip": "192.168.250.100",
+      "port": 34543
+    },
+    "suricata": {
+      "eve": {
+        "dns": {
+          "id": 61968,
+          "rcode": "NOERROR",
+          "rrname": "web.prod.cloud.netflix.com",
+          "rrtype": "AAAA",
+          "type": "answer"
+        },
+        "event_type": "dns",
+        "flow_id": "2000028733502834",
+        "in_iface": "enp0s3"
+      }
+    },
+    "tags": [
+      "forwarded",
+      "suricata-eve"
+    ]
+  },
+  "fields": {
+    "dns.type": [
+      "answer"
+    ],
+    "elastic_agent.version": [
+      "9.2.4"
+    ],
+    "event.category": [
+      "network"
+    ],
+    "dns.question.subdomain": [
+      "web.prod.cloud"
+    ],
+    "dns.answers.data": [
+      "web.prod.dradis.netflix.com",
+      "web.prod.us-east-1.internal.dradis.netflix.com",
+      "apiproxy-website-nlb-prod-2-22bf9dee8ebc92ff.elb.us-east-1.amazonaws.com",
+      "2600:1f18:631e:2f82:c8cd:27b2:00ac:8dbf",
+      "2600:1f18:631e:2f80:77e5:13a7:6533:7584",
+      "2600:1f18:631e:2f84:ceae:e049:001e:6a96"
+    ],
+    "observer.vendor": [
+      "OISF"
+    ],
+    "dns.answers.type": [
+      "CNAME",
+      "CNAME",
+      "CNAME",
+      "AAAA",
+      "AAAA",
+      "AAAA"
+    ],
+    "source.ip": [
+      "192.168.250.100"
+    ],
+    "agent.name": [
+      "DavidUbuntu"
+    ],
+    "destination.address": [
+      "192.168.250.1"
+    ],
+    "suricata.eve.event_type": [
+      "dns"
+    ],
+    "network.community_id": [
+      "1:mso6ydrCyh1tnB2H95VSPkgPpIM="
+    ],
+    "observer.mac": [
+      "08-00-27-C1-C3-7D",
+      "C6-DB-E1-BF-39-A6"
+    ],
+    "dns.answers.ttl": [
+      28,
+      10,
+      10,
+      50,
+      50,
+      50
+    ],
+    "event.agent_id_status": [
+      "verified"
+    ],
+    "suricata.eve.dns.rcode": [
+      "NOERROR"
+    ],
+    "event.kind": [
+      "event"
+    ],
+    "suricata.eve.flow_id": [
+      "2000028733502834"
+    ],
+    "input.type": [
+      "log"
+    ],
+    "log.offset": [
+      18362078
+    ],
+    "suricata.eve.in_iface": [
+      "enp0s3"
+    ],
+    "data_stream.type": [
+      "logs"
+    ],
+    "dns.answers.name": [
+      "web.prod.cloud.netflix.com",
+      "web.prod.dradis.netflix.com",
+      "web.prod.us-east-1.internal.dradis.netflix.com",
+      "apiproxy-website-nlb-prod-2-22bf9dee8ebc92ff.elb.us-east-1.amazonaws.com",
+      "apiproxy-website-nlb-prod-2-22bf9dee8ebc92ff.elb.us-east-1.amazonaws.com",
+      "apiproxy-website-nlb-prod-2-22bf9dee8ebc92ff.elb.us-east-1.amazonaws.com"
+    ],
+    "tags": [
+      "forwarded",
+      "suricata-eve"
+    ],
+    "dns.question.top_level_domain": [
+      "com"
+    ],
+    "agent.id": [
+      "ea4246c1-ec1f-4da9-b559-480336c39ad3"
+    ],
+    "source.port": [
+      34543
+    ],
+    "ecs.version": [
+      "8.17.0"
+    ],
+    "observer.type": [
+      "ids"
+    ],
+    "event.created": [
+      "2026-01-31T03:42:44.416Z"
+    ],
+    "suricata.eve.dns.rrname": [
+      "web.prod.cloud.netflix.com"
+    ],
+    "agent.version": [
+      "9.2.4"
+    ],
+    "observer.ip": [
+      "192.168.250.100",
+      "fe80::b0c9:b802:756b:f475",
+      "172.17.0.1"
+    ],
+    "dns.resolved_ip": [
+      "2600:1f18:631e:2f82:c8cd:27b2:ac:8dbf",
+      "2600:1f18:631e:2f80:77e5:13a7:6533:7584",
+      "2600:1f18:631e:2f84:ceae:e049:1e:6a96"
+    ],
+    "destination.port": [
+      53
+    ],
+    "source.address": [
+      "192.168.250.100"
+    ],
+    "agent.type": [
+      "filebeat"
+    ],
+    "event.module": [
+      "suricata"
+    ],
+    "network.protocol": [
+      "dns"
+    ],
+    "related.ip": [
+      "2600:1f18:631e:2f82:c8cd:27b2:ac:8dbf",
+      "2600:1f18:631e:2f80:77e5:13a7:6533:7584",
+      "2600:1f18:631e:2f84:ceae:e049:1e:6a96",
+      "192.168.250.100",
+      "192.168.250.1"
+    ],
+    "dns.header_flags": [
+      "RD",
+      "RA"
+    ],
+    "dns.question.registered_domain": [
+      "netflix.com"
+    ],
+    "observer.product": [
+      "Suricata"
+    ],
+    "elastic_agent.snapshot": [
+      false
+    ],
+    "dns.question.name": [
+      "web.prod.cloud.netflix.com"
+    ],
+    "suricata.eve.dns.id": [
+      61968
+    ],
+    "elastic_agent.id": [
+      "ea4246c1-ec1f-4da9-b559-480336c39ad3"
+    ],
+    "data_stream.namespace": [
+      "default"
+    ],
+    "dns.id": [
+      "61968"
+    ],
+    "dns.question.type": [
+      "AAAA"
+    ],
+    "destination.ip": [
+      "192.168.250.1"
+    ],
+    "observer.hostname": [
+      "DavidUbuntu"
+    ],
+    "network.transport": [
+      "udp"
+    ],
+    "event.ingested": [
+      "2026-01-31T03:42:45.000Z"
+    ],
+    "@timestamp": [
+      "2026-01-31T03:42:43.632Z"
+    ],
+    "suricata.eve.dns.rrtype": [
+      "AAAA"
+    ],
+    "data_stream.dataset": [
+      "suricata.eve"
+    ],
+    "event.type": [
+      "protocol"
+    ],
+    "log.file.path": [
+      "/var/log/suricata/eve.json"
+    ],
+    "agent.ephemeral_id": [
+      "46844854-fe52-4b25-8e97-1d998257571d"
+    ],
+    "dns.response_code": [
+      "NOERROR"
+    ],
+    "suricata.eve.dns.type": [
+      "answer"
+    ],
+    "event.dataset": [
+      "suricata.eve"
+    ]
+  }
+}
